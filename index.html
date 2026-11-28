@@ -3379,6 +3379,141 @@ html.priv51 .pm75-v,html.priv51 .pm75-n,html.priv51 .cu-tot,html.priv51 #deudas-
 :is(html:not(.t-claro),html.t-claro) .fl73-w>div:first-child>div:first-child>div:nth-child(2){font:780 30px/1.15 var(--num,-apple-system)!important;letter-spacing:-.8px!important}
 :is(html:not(.t-claro),html.t-claro) .cero75,:is(html:not(.t-claro),html.t-claro) .cero75 *{color:var(--ink-3)!important;-webkit-text-fill-color:currentColor}
 
+/* ══ v7.5 · Ventanas de ECUAQUIMICA y AGROLEON ══ */
+/* Colores de cada empresa */
+.pe76-eq,.fe76-eq{--em:#2fbf86;--em2:#3a78e0}
+.pe76-ag,.fe76-ag{--em:#e3c200;--em2:#3faa2a}
+html.t-claro .pe76-eq,html.t-claro .fe76-eq{--em:#1d8a5e;--em2:#2a62c6}
+html.t-claro .pe76-ag,html.t-claro .fe76-ag{--em:#b39400;--em2:#2f8a1e}
+html:not(.t-claro) :is(.pe76-eq,.fe76-eq) .lg76{filter:brightness(0) invert(1)}
+.lg76{width:auto;display:block}
+
+/* Tonos de los íconos */
+.t76-warn{background:var(--s-warn-bg);color:var(--s-warn)}
+.t76-info{background:var(--s-info-bg);color:var(--s-info)}
+.t76-ok{background:var(--s-ok-bg);color:var(--s-ok)}
+.t76-neu{background:rgba(167,139,250,.18);color:#c4b5fd}
+html.t-claro .t76-neu{background:#efeafc;color:#6d28d9}
+
+/* ── Panel de la empresa ── */
+.pe76{padding-bottom:4px}
+.pe76-hero{position:relative;overflow:hidden;padding:16px 18px 14px;border-radius:var(--r-card,24px);margin-bottom:12px}
+html:not(.t-claro) .pe76-hero{background:linear-gradient(150deg,color-mix(in srgb,var(--em) 34%,transparent),color-mix(in srgb,var(--em2) 22%,transparent) 70%);box-shadow:inset 0 0 0 .5px color-mix(in srgb,var(--em) 45%,transparent)}
+html.t-claro .pe76-hero{background:linear-gradient(150deg,color-mix(in srgb,var(--em) 16%,#fff),#fff 75%);box-shadow:inset 0 0 0 .5px color-mix(in srgb,var(--em) 30%,transparent),0 10px 26px -20px rgba(22,19,43,.35)}
+.pe76-lg{display:flex;align-items:center;gap:8px;height:40px;margin-bottom:10px}
+.pe76-lg span{font:800 19px -apple-system,system-ui,sans-serif;letter-spacing:.2px;color:var(--em)}
+.pe76-hero>small{display:block;font-size:13px;font-weight:600;color:var(--ink-2)}
+.pe76-v{display:block;font:780 34px/1.15 var(--num,-apple-system);letter-spacing:-.9px;color:var(--ink);margin:2px 0 2px}
+.pe76-hero>p{margin:0;font-size:12.5px;color:var(--ink-3)}
+.pe76-mes{display:flex;align-items:baseline;justify-content:space-between;margin-top:12px;padding-top:10px;border-top:.5px solid var(--card-b)}
+.pe76-mes span{font-size:13px;color:var(--ink-2)}
+.pe76-mes b{font:720 16px var(--num,-apple-system);color:var(--ink)}
+.pe76 .av69{margin:0 0 12px}
+.pe76-h{font-size:13px;font-weight:650;color:var(--ink-2);margin:16px 4px 7px}
+.pe76-l{border-radius:20px;background:var(--card);border:.5px solid var(--card-b);padding:2px 14px}
+.pe76-r,.pe76-x{display:flex;align-items:center;gap:12px;width:100%;padding:11px 0;border:0;background:none;text-align:left;color:var(--ink);font:inherit;border-bottom:.5px solid var(--card-b)}
+.pe76-r{cursor:pointer;transition:opacity .15s}
+.pe76-r:active{opacity:.55}
+.pe76-l>:last-child,.pe76-u>.pe76-x:nth-last-child(2){border-bottom:0}
+.pe76-r.off{opacity:.55}
+.pe76-i{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.pe76-i.sm{width:32px;height:32px;border-radius:10px}
+.pe76-t{flex:1;min-width:0}
+.pe76-t b{display:block;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pe76-t small{display:block;font-size:12.5px;color:var(--ink-3);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pe76-m{display:flex;flex-direction:column;align-items:flex-end;flex-shrink:0;text-align:right}
+.pe76-m em{font:720 15px var(--num,-apple-system);font-style:normal;color:var(--ink)}
+.pe76-m em.ok{color:var(--s-ok)}
+.pe76-m small{font-size:11.5px;color:var(--ink-3);margin-top:1px}
+.pe76-m small.pend{color:var(--s-warn);font-weight:600}
+.pe76-m small.ok{color:var(--s-ok);font-weight:600}
+.pe76-ch{color:var(--ink-3);flex-shrink:0;margin-left:-4px}
+.pe76-x .pe76-t b{font-size:14px}
+.pe76-ver{display:flex;align-items:center;justify-content:center;gap:3px;width:100%;padding:11px 0 10px;border:0;border-top:.5px solid var(--card-b);background:none;color:var(--accent,#a78bfa);font:600 13.5px -apple-system,system-ui,sans-serif;cursor:pointer}
+html.t-claro .pe76-ver{color:#6d28d9}
+.pe76-p{margin:12px 6px 4px;font-size:12px;line-height:1.4;color:var(--ink-3);text-align:center}
+
+/* ── Ventana para registrar ── */
+.fe76-cab{display:flex;align-items:center;gap:12px;margin:0 0 6px}
+.fe76-ic{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.fe76-tt{flex:1;min-width:0}
+.fe76-tt b{display:block;font-size:18px;font-weight:700;color:var(--ink)}
+.fe76-tt small{display:block;font-size:12.5px;color:var(--ink-3);margin-top:1px}
+.fe76-emp{flex-shrink:0;height:36px;padding:0 10px;border-radius:12px;display:flex;align-items:center;justify-content:center;cursor:pointer;border:.5px solid color-mix(in srgb,var(--em) 40%,transparent);background:color-mix(in srgb,var(--em) 16%,transparent)}
+.fe76-emp:active{transform:scale(.94)}
+/* Monto grande */
+.fe76-mo{display:flex;align-items:baseline;justify-content:center;gap:4px;margin:14px 0 2px;padding:8px 0;cursor:text}
+.fe76-mo span{font:700 26px var(--num,-apple-system);color:var(--ink-3)}
+.fe76-mo input{width:6.2ch;min-width:0;border:0;outline:0;background:none;padding:0;color:var(--ink);font:780 46px/1.1 var(--num,-apple-system);letter-spacing:-1.4px;text-align:left;font-variant-numeric:tabular-nums;caret-color:var(--em)}
+.fe76-mo input::placeholder{color:var(--ink-3);opacity:.55}
+.fe76-mo:focus-within{}
+.fe76-ctx{margin:0 0 14px;text-align:center;font-size:12.5px;color:var(--ink-3)}
+.fe76-ctx b{color:var(--ink-2);font-weight:650}
+/* Etiquetas */
+.fe76-lb{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:650;color:var(--ink-2);margin:14px 2px 7px}
+.fe76-add{display:flex;align-items:center;gap:3px;border:0;background:none;padding:2px 0;color:var(--accent,#a78bfa);font:600 13px -apple-system,system-ui,sans-serif;cursor:pointer}
+html.t-claro .fe76-add{color:#6d28d9}
+/* ¿Qué fue? */
+.fe76-sg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.fe76-sg button{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px 9px;border-radius:14px;border:.5px solid var(--card-b);background:var(--card);color:var(--ink-2);font:600 13px -apple-system,system-ui,sans-serif;cursor:pointer;transition:background .18s,border-color .18s,color .18s,transform .2s cubic-bezier(.3,1.4,.5,1)}
+.fe76-sg button:active{transform:scale(.95)}
+.fe76-sg button svg{opacity:.75}
+.fe76-sg button.on{color:var(--ink);border-color:var(--em);background:color-mix(in srgb,var(--em) 18%,transparent);box-shadow:inset 0 0 0 1px var(--em)}
+.fe76-sg button.on svg{opacity:1;color:var(--em)}
+/* Sucursal */
+.fe76-su{display:flex;gap:7px;overflow-x:auto;margin:0 -16px;padding:1px 16px 3px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.fe76-su::-webkit-scrollbar{display:none}
+.fe76-su button{flex-shrink:0;height:34px;padding:0 13px;border-radius:999px;border:.5px solid var(--card-b);background:var(--card);color:var(--ink-2);font:600 13px -apple-system,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+.fe76-su button.on{color:var(--ink);border-color:var(--em);background:color-mix(in srgb,var(--em) 18%,transparent);box-shadow:inset 0 0 0 1px var(--em)}
+/* Cuenta */
+.fe76-cc{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.cc76{position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;padding:10px 2px 8px;border-radius:14px;border:.5px solid var(--card-b);background:var(--card);cursor:pointer;color:var(--ink-2);transition:transform .2s cubic-bezier(.3,1.4,.5,1)}
+.cc76:active{transform:scale(.95)}
+.cc76 small{font-size:11.5px;font-weight:600}
+.cc76-lg{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.cc76-lg img{width:28px!important;height:28px!important;object-fit:contain;filter:none!important}
+.cc76-lg svg{width:28px;height:28px}
+.cc76-lg svg [stroke]{stroke:#6b5a12}
+.cc76-lg svg [fill]:not([fill="none"]){fill:#6b5a12}
+.cc76.on{border-color:var(--accent,#a78bfa);box-shadow:inset 0 0 0 1.5px var(--accent,#a78bfa);color:var(--ink)}
+html.t-claro .cc76.on{border-color:#6d28d9;box-shadow:inset 0 0 0 1.5px #6d28d9}
+.cc76-ok{position:absolute;top:5px;right:5px;width:16px;height:16px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--accent,#a78bfa);color:#fff;transform:scale(0);transition:transform .25s cubic-bezier(.3,1.5,.5,1)}
+html.t-claro .cc76-ok{background:#6d28d9}
+.cc76.on .cc76-ok,.vh76.on .cc76-ok{transform:scale(1)}
+/* Vehículos */
+.fe76-vh{display:flex;flex-direction:column;gap:7px}
+.vh76{position:relative;display:flex;align-items:center;gap:11px;padding:9px 12px;border-radius:14px;border:.5px solid var(--card-b);background:var(--card);cursor:pointer;color:var(--ink)}
+.vh76.on{border-color:var(--em);box-shadow:inset 0 0 0 1px var(--em)}
+.vh76 .cc76-ok{position:static;margin-left:2px;background:var(--em);color:#fff}
+.vh76-q{border:0;background:none;padding:4px 2px;color:var(--ink-3);font:500 12.5px -apple-system,system-ui,sans-serif;cursor:pointer}
+.fe76-vacio{padding:12px 14px;border-radius:14px;border:.5px dashed var(--card-b);font-size:13px;color:var(--ink-3);text-align:center}
+/* Guardar */
+.fe76-ok{margin-top:18px!important;transition:opacity .2s}
+.fe76-ok:not(.listo){opacity:.6}
+/* Pago de sueldo */
+.fe76 .av69{margin:10px 0 0}
+.fe76-pg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fe76-pg button{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:14px;border-radius:18px;border:.5px solid var(--card-b);background:var(--card);color:var(--ink);text-align:left;cursor:pointer;transition:transform .2s cubic-bezier(.3,1.4,.5,1)}
+.fe76-pg button:active{transform:scale(.96)}
+.fe76-pg .pe76-i{margin-bottom:6px}
+.fe76-pg b{font-size:15px;font-weight:650}
+.fe76-pg small{font-size:12px;color:var(--ink-3)}
+/* Comisiones */
+.fe76-cm{display:flex;flex-direction:column;gap:7px}
+.cm76{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:14px;border:.5px solid var(--card-b);background:var(--card);cursor:pointer;color:var(--ink)}
+.cm76>div{flex:1;min-width:0}
+.cm76>div>div:first-child{font-size:14.5px;font-weight:600}
+.cm76>div>div:last-child{font-size:12px;color:var(--ink-3)}
+.cm76-c{width:20px;height:20px;accent-color:var(--s-ok);flex-shrink:0}
+.cm76-v{width:88px;padding:7px 9px;border-radius:10px;border:.5px solid var(--card-b);background:var(--vz-grid,rgba(127,127,127,.12));color:var(--ink);font:700 15px var(--num,-apple-system);text-align:right;outline:0}
+.fe76-sel select{width:100%}
+
+/* Modo privado */
+html.priv51 .pe76-v,html.priv51 .pe76-mes b,html.priv51 .pe76-m em,html.priv51 .fe76-ctx b{filter:blur(8px);transition:filter .2s}
+@media (prefers-reduced-motion:reduce){.fe76-sg button,.cc76,.cc76-ok,.fe76-pg button{transition:none}}
+.fe76-sel select{height:46px;padding:0 14px;border-radius:14px;border:.5px solid var(--card-b);background:var(--card);color:var(--ink);font:600 15px -apple-system,system-ui,sans-serif;text-align:left;text-align-last:left}
+.fe76-emp .lg76{max-width:96px}
+
 </style>
 </head>
 <body>
@@ -4007,7 +4142,7 @@ var BASE_BALANCES={'Efectivo':0,'Banco Pichincha':0,'Jardín Azuayo':0,'Banco Gu
    NÚCLEO v3.3 — almacenamiento, dinero, clasificación de flujos,
    respaldo y seguridad
    ══════════════════════════════════════════════════════════════ */
-var APP_VERSION='7.4.0';
+var APP_VERSION='7.5.1';
 var STORE_KEY='finanzas_jr_v4';          // formato actual (todo el historial)
 var STORE_KEY_V3='finanzas_javier_v3';   // formato anterior (se conserva como respaldo)
 var STORE_KEY_PREV='finanzas_jr_v4_antes_import'; // copia automática antes de importar
@@ -17113,6 +17248,212 @@ function ceros75(root){ if(!root||root.nodeType!==1||!root.isConnected) return; 
 (function(){ var cola=new Set(), pend=false; function vaciar(){ pend=false; var l=[]; cola.forEach(function(x){ l.push(x); }); cola.clear(); l.forEach(function(x){ try{ ceros75(x); }catch(e){} }); }
   new MutationObserver(function(ms){ ms.forEach(function(m){ var t=m.target.nodeType===1?m.target:m.target.parentElement; if(t&&t.closest&&t.closest('.screen,.inner-screen')) cola.add(t); });
     if(!pend&&cola.size){ pend=true; _libre70(vaciar,600); } }).observe(document.body,{childList:true,subtree:true}); })();
+
+/* ══ v7.5 · Cápsula de Inicio visible + ventanas de ECUAQUIMICA y AGROLEON rediseñadas ══ */
+
+/* ── 1. La cápsula "Hoy" ya no se esconde detrás de la isla dinámica: siempre va bajo la cabecera ── */
+(function(){ var o=window.isla60; if(typeof o!=='function') return;
+  window.isla60=function(){ var el=o(); if(el&&el.classList.contains('dyn')){ el.classList.remove('dyn'); el.style.top=''; } return el; }; })();
+
+/* Íconos que faltaban */
+if(typeof IC46!=='undefined'){
+  IC46.comida=IC57.comida; IC46.bus=IC57.bus; IC46.cama=IC57.cama; IC46.gas=IC57.gas; IC46.sueldo=IC57.sueldo; IC46.estrella=IC57.comision;
+  IC46.sunrise='<path d="M12 3v3M5.6 8.6l1.5 1.5M18.4 8.6l-1.5 1.5M3 15h2M19 15h2M2.5 19h19"/><path d="M7.5 15a4.5 4.5 0 0 1 9 0"/>';
+  IC46.car='<path d="M5 17V12.5l1.8-4.6A2 2 0 0 1 8.7 6.6h6.6a2 2 0 0 1 1.9 1.3l1.8 4.6V17"/><path d="M3.5 12.5h17V17h-17z"/><circle cx="7.5" cy="17.5" r="1.6"/><circle cx="16.5" cy="17.5" r="1.6"/>';
+  IC46.pin='<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>';
+}
+
+var EMP76={
+  EQ:{n:'ECUAQUIMICA',cls:'eq',logo:function(){ return LOGO_EQ; }},
+  AG:{n:'AGROLEON',cls:'ag',logo:function(){ return LOGO_AG; }}
+};
+function _lg76(k,h){ return '<img class="lg76" src="'+EMP76[k].logo()+'" alt="'+EMP76[k].n+'" style="height:'+h+'px">'; }
+
+/* Lo que llevas este mes con la empresa, por tipo (mismo filtro que el panel anterior) */
+function mesEmp76(emp){
+  var ym=mesLocal(), o={alim:0,viaje:0,hosp:0,total:0,n:0,nAlim:0,nViaje:0,nHosp:0,lista:[]};
+  state.transactions.forEach(function(t){
+    if(t.arch||t.tipo!=='EGRESO'||t.empresa!==emp||t.reimb!=='SÍ'||t.cat==='Custodia/Paso'||(t.fecha||'').slice(0,7)!==ym) return;
+    var m=+t.monto||0; o.total+=m; o.n++; o.lista.push(t);
+    if(t.cat==='Alimentación'){ o.alim+=m; o.nAlim++; } else if(t.cat==='Transporte'){ o.viaje+=m; o.nViaje++; } else if(t.cat==='Hogar'||/hospedaje/i.test(t.desc||'')){ o.hosp+=m; o.nHosp++; }
+  });
+  ['alim','viaje','hosp','total'].forEach(function(k){ o[k]=r2(o[k]); });
+  o.lista.sort(function(a,b){ return a.fecha<b.fecha?1:a.fecha>b.fecha?-1:(+b.id||0)-(+a.id||0); });
+  return o;
+}
+/* ¿Ya te pagaron este gasto? */
+function pagados76(){ var s=new Set(state.reimbPagados||[]); (state.ciclosEQ||[]).forEach(function(c){ if(c.estado==='pagado') (c.txIds||[]).forEach(function(id){ s.add(id); }); }); return s; }
+
+function _icCat76(t){ return t.cat==='Alimentación'?['comida','warn']:t.cat==='Transporte'?[/combustible/i.test(t.desc||'')?'gas':'bus','info']:['cama','neu']; }
+function _cuenta76(n,v){ return n>0?'<em>'+fmt$(v)+'</em><small>'+n+(n===1?' gasto':' gastos')+'</small>':'<small>Nada este mes</small>'; }
+
+function _fila76(o){
+  return '<button type="button" class="pe76-r'+(o.off?' off':'')+'" onclick="'+o.click+'">'
+    +'<span class="pe76-i t76-'+o.tono+'">'+ic46(o.ic,20)+'</span>'
+    +'<span class="pe76-t"><b>'+o.n+'</b><small>'+o.s+'</small></span>'
+    +'<span class="pe76-m">'+o.m+'</span>'+ic46('chev',16,'pe76-ch')+'</button>';
+}
+
+function panel76(k){
+  var E=EMP76[k], me=mesEmp76(E.n), f=null, pg=pagados76(), mesN=MESES[+mesLocal().slice(5,7)-1].toLowerCase();
+  try{ f=financiaEmpresas()[k]; }catch(e){ f={tot:0,n:0}; }
+  var h='<div class="pe76 pe76-'+E.cls+'">';
+  /* Cabecera de la empresa: lo que te deben */
+  h+='<div class="pe76-hero"><div class="pe76-lg">'+_lg76(k,k==='EQ'?40:40)+(k==='AG'?'<span>AGROLEON</span>':'')+'</div>'
+    +'<small>Te deben</small><b class="pe76-v">'+fmt$(f.tot||0)+'</b>'
+    +'<p>'+((f.tot||0)>0
+        ?((f.n||0)>0?f.n+(f.n===1?' gasto sin pagar':' gastos sin pagar'):'Pendiente de pago')+(f.viejo?' · desde el '+fechaCorta(f.viejo).replace(/^\S+ /,''):'')
+        :'Estás al día: no te deben nada')+'</p>'
+    +'<div class="pe76-mes"><span>Gastos de ruta en '+mesN+'</span><b>'+fmt$(me.total)+'</b></div></div>';
+  if(k==='AG'&&f.mas30n) h+=aviso69('atento',fmt$(f.mas30)+' llevan más de 30 días',(f.mas30n===1?'1 gasto':f.mas30n+' gastos')+' de AGROLEON siguen sin pagarse.',{icon:'clock'});
+  /* Qué vas a registrar */
+  h+='<div class="pe76-h">Registrar</div><div class="pe76-l">';
+  if(k==='EQ'){
+    var rec=0; try{ rec=sueldoRecibidoMes56(mesLocal()); }catch(e){}
+    h+=_fila76({click:_ir57('alim_eq'),ic:'comida',tono:'warn',n:'Alimentación',s:'Comidas en ruta',m:_cuenta76(me.nAlim,me.alim)})
+      +_fila76({click:_ir57('transp_eq'),ic:'bus',tono:'info',n:'Viaje',s:'Pasaje, taxi o peaje',m:_cuenta76(me.nViaje,me.viaje)})
+      +_fila76({click:_ir57('hospedaje_eq'),ic:'cama',tono:'neu',n:'Hospedaje',s:'Hotel o pensión',m:_cuenta76(me.nHosp,me.hosp)})
+      +_fila76({click:_ir57('ingreso_eq'),ic:'sueldo',tono:'ok',n:'Pago de sueldo',s:'Quincena o fin de mes',m:rec>0?'<em class="ok">'+fmt$(rec)+'</em><small>recibido</small>':'<small>Aún no este mes</small>'});
+  } else {
+    var coms=(state.perfil&&state.perfil.comisiones)||[];
+    h+=_fila76({click:_ir57('alim_ag'),ic:'comida',tono:'warn',n:'Alimentación',s:'Comidas en ruta',m:_cuenta76(me.nAlim,me.alim)})
+      +_fila76({click:_ir57('combustible_ag'),ic:'gas',tono:'info',n:'Combustible',s:'Vehículo y movilización',m:_cuenta76(me.nViaje,me.viaje)})
+      +_fila76({click:_ir57('hospedaje_ag'),ic:'cama',tono:'neu',n:'Hospedaje',s:'Hotel o pensión',m:_cuenta76(me.nHosp,me.hosp)})
+      +(coms.length
+        ?_fila76({click:_ir57('comision_ag'),ic:'estrella',tono:'ok',n:'Comisión',s:'Cobro del mes anterior',m:'<small>'+coms.length+(coms.length===1?' en tu perfil':' en tu perfil')+'</small>'})
+        :_fila76({click:"showToast('Primero agrega tus comisiones en tu perfil')",off:true,ic:'estrella',tono:'neu',n:'Comisión',s:'Agrega tus comisiones en tu perfil',m:''}));
+  }
+  h+='</div>';
+  /* Lo último que registraste con la empresa */
+  if(me.lista.length){
+    h+='<div class="pe76-h">Últimos de '+mesN+'</div><div class="pe76-l pe76-u">';
+    me.lista.slice(0,4).forEach(function(t){ var c=_icCat76(t), ok=pg.has(t.id);
+      h+='<div class="pe76-x"><span class="pe76-i sm t76-'+c[1]+'">'+ic46(c[0],15)+'</span>'
+        +'<span class="pe76-t"><b>'+esc(t.desc||t.cat)+'</b><small>'+fechaCorta(t.fecha)+(t.sector?' · '+esc(t.sector):'')+'</small></span>'
+        +'<span class="pe76-m"><em>'+fmt$(t.monto)+'</em><small class="'+(ok?'ok':'pend')+'">'+(ok?'Pagado':'Pendiente')+'</small></span></div>'; });
+    h+='<button type="button" class="pe76-ver" onclick="closeKitsModal();setTimeout(function(){goTo(\'reimb\');},120)">Ver todo en Reembolsos'+ic46('chev',14)+'</button></div>';
+  }
+  h+='<p class="pe76-p">'+(k==='EQ'?'Alimentación, viaje y hospedaje se guardan como reembolsables y se suman a lo que te deben.':'AGROLEON te reembolsa estos gastos de ruta; lo pendiente se suma a lo que te deben.')+'</p></div>';
+  return h;
+}
+window.panelEQ57=function(){ return panel76('EQ'); };
+window.panelAG57=function(){ return panel76('AG'); };
+
+/* ── 2. Ventanas para registrar un gasto de la empresa ── */
+var FORM76={
+  alim_eq:{k:'EQ',t:'Alimentación',ic:'comida',tono:'warn',dk:'alim',nk:'nAlim',que:'en alimentación',desc:['Desayuno','Almuerzo','Merienda']},
+  transp_eq:{k:'EQ',t:'Viaje',ic:'bus',tono:'info',dk:'viaje',nk:'nViaje',que:'en viajes',desc:['Pasaje','Taxi','Peaje']},
+  hospedaje_eq:{k:'EQ',t:'Hospedaje',ic:'cama',tono:'neu',dk:'hosp',nk:'nHosp',que:'en hospedaje'},
+  alim_ag:{k:'AG',t:'Alimentación',ic:'comida',tono:'warn',dk:'alim',nk:'nAlim',que:'en alimentación',desc:['Desayuno','Almuerzo','Merienda'],suc:true},
+  hospedaje_ag:{k:'AG',t:'Hospedaje',ic:'cama',tono:'neu',dk:'hosp',nk:'nHosp',que:'en hospedaje',suc:true},
+  combustible_ag:{k:'AG',t:'Combustible',ic:'gas',tono:'info',dk:'viaje',nk:'nViaje',que:'en combustible y movilización',suc:true,veh:true}
+};
+var SUC76=['Tena','Puyo','Santa Ana','Macas','Sucúa','Logroño','Méndez','Limón Indanza','Gualaquiza','Yantzaza'];
+var DESC_IC76={Desayuno:'sunrise',Almuerzo:'sun',Merienda:'moon',Pasaje:'bus',Taxi:'car',Peaje:'pin'};
+
+function _cab76(k,titulo,ic,tono,sub){
+  return '<div class="fe76-cab"><span class="fe76-ic t76-'+tono+'">'+ic46(ic,22)+'</span>'
+    +'<span class="fe76-tt"><b>'+titulo+'</b><small>'+sub+'</small></span>'
+    +'<button type="button" class="fe76-emp fe76-'+EMP76[k].cls+'" onclick="hap50&&hap50();closeKitsModal();setTimeout(function(){quickAction(\''+(k==='EQ'?'ecuaquimica_panel':'agroleon_panel')+'\');},100)" aria-label="Volver a '+EMP76[k].n+'">'+_lg76(k,k==='EQ'?17:24)+'</button></div>';
+}
+function _cuentas76(sel){
+  return '<div class="fe76-lb">Pagaste con</div><div class="fe76-cc">'
+    +_cuentaCardsData.map(function(c){ var e=CTA_ESTILO[c.val]||{tile:'#fff'}, on=c.val===sel, tl=c.val==='Banco Guayaquil'?'#c2127c':e.tile;
+      return '<button type="button" id="qa-cc-'+c.val.replace(/\s+/g,'_')+'" class="cc76'+(on?' on':'')+'" onclick="qaSelectCuenta(\''+c.val.replace(/'/g,"\\'")+'\')" aria-pressed="'+on+'">'
+        +'<span class="cc76-lg" style="background:'+tl+'">'+(BANK_LOGOS[c.val]||'')+'</span><small>'+c.label+'</small>'
+        +'<i class="cc76-ok">'+ic46('check',11)+'</i></button>'; }).join('')
+    +'</div><input type="hidden" id="qa-cuenta-sel" value="'+sel+'">';
+}
+
+function form76(type){
+  var F=FORM76[type], E=EMP76[F.k], me=mesEmp76(E.n), body=document.getElementById('kits-modal-body'), m=document.getElementById('kits-modal'); if(!body||!m) return;
+  var h='<div class="fe76 fe76-'+E.cls+'">'
+    +_cab76(F.k,F.t,F.ic,F.tono,E.n+' te lo reembolsa');
+  /* Monto */
+  h+='<label class="fe76-mo"><span>$</span><input id="qa-monto" type="text" placeholder="0.00" inputmode="none" autocomplete="off" aria-label="Monto"></label>'
+    +'<p class="fe76-ctx">'+(me[F.nk]>0?'Este mes llevas <b>'+fmt$(me[F.dk])+'</b> '+F.que+' con '+E.n:'Es tu primer gasto '+F.que+' con '+E.n+' este mes')+'</p>';
+  /* Qué fue */
+  if(F.desc){
+    h+='<div class="fe76-lb">¿Qué fue?</div><div class="fe76-sg" role="group">'
+      +F.desc.map(function(d){ return '<button type="button" id="qa-desc-btn-'+d+'" onclick="qaPickDesc(\''+d+'\')">'+ic46(DESC_IC76[d]||'dot',17)+'<span>'+d+'</span></button>'; }).join('')
+      +'</div><input type="hidden" id="qa-desc" value="'+F.desc[0]+'">';
+  }
+  /* Vehículo */
+  if(F.veh){
+    var vehs=state.vehiculos||[];
+    h+='<div class="fe76-lb">Vehículo<button type="button" class="fe76-add" onclick="qaAddVehiculo()">'+ic46('plus',13)+'Agregar</button></div>';
+    h+=vehs.length?'<div id="qa-veh-list" class="fe76-vh">'+vehs.map(function(v){
+        return '<div id="veh-card-'+v.id+'" class="vh76" role="button" tabindex="0" onclick="qaSelVehiculo(\''+v.id+'\')">'
+          +'<span class="pe76-i sm t76-info">'+ic46('car',16)+'</span><span class="pe76-t"><b>'+esc(v.marca)+'</b><small>'+esc(v.placa)+'</small></span>'
+          +'<button type="button" class="vh76-q" onclick="event.stopPropagation();qaQuitarVehiculo(\''+v.id+'\')">Quitar</button>'
+          +'<i class="cc76-ok">'+ic46('check',11)+'</i></div>'; }).join('')+'</div>'
+      :'<div class="fe76-vacio">Aún no tienes vehículos. Agrega uno para saber en cuál cargaste.</div>';
+    h+='<input type="hidden" id="qa-veh-sel" value="">';
+  }
+  /* Sucursal */
+  if(F.suc){
+    h+='<div class="fe76-lb">Sucursal</div><div class="fe76-su" role="group"><button type="button" class="on" data-s="">Sin especificar</button>'
+      +SUC76.map(function(s){ return '<button type="button" data-s="'+s+'">'+s+'</button>'; }).join('')
+      +'</div><input type="hidden" id="qa-sucursal" value="">';
+  }
+  h+=_cuentas76('Efectivo');
+  h+='<button type="button" class="btn-main fe76-ok" id="fe76-ok" onclick="confirmarQA()">Guardar</button></div>';
+  body.innerHTML=h;
+  var t=m.querySelector('.modal-title'); if(t) t.textContent='Gastos de ruta';
+  m.classList.add('fe76-modal');
+  /* Sucursal: un toque */
+  var su=body.querySelector('.fe76-su'); if(su) su.addEventListener('click',function(e){ var b=e.target.closest('button[data-s]'); if(!b) return;
+    [].forEach.call(su.children,function(x){ x.classList.toggle('on',x===b); }); document.getElementById('qa-sucursal').value=b.dataset.s; try{ hap50(); }catch(er){} });
+  /* El botón dice cuánto vas a guardar */
+  var inp=document.getElementById('qa-monto'), ok=document.getElementById('fe76-ok');
+  var pinta=function(){ var v=parseFloat((inp.value||'').replace(',','.')); ok.textContent=v>0?'Guardar '+fmt$(v):'Guardar'; ok.classList.toggle('listo',v>0); };
+  inp.addEventListener('input',pinta);
+}
+
+/* Los botones elegidos se marcan con clases (las ventanas nuevas no usan estilos sueltos) */
+_w43('qaPickDesc',function(r,val){ document.querySelectorAll('.fe76 [id^="qa-desc-btn-"]').forEach(function(b){ b.removeAttribute('style'); var on=b.id==='qa-desc-btn-'+val; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); }); });
+_w43('qaSelectCuenta',function(r,val){ document.querySelectorAll('.fe76 .cc76').forEach(function(b){ b.removeAttribute('style'); var lb=b.querySelector('small'); if(lb) lb.removeAttribute('style'); var on=b.id==='qa-cc-'+val.replace(/\s+/g,'_'); b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); }); try{ hap50(); }catch(e){} });
+_w43('qaSelVehiculo',function(r,id){ document.querySelectorAll('.fe76 .vh76').forEach(function(c){ c.removeAttribute('style'); c.classList.toggle('on',c.id==='veh-card-'+id); }); try{ hap50(); }catch(e){} });
+
+/* Pago de sueldo ECUAQUIMICA: elegir quincena o fin de mes */
+function ingresoEQ76(){
+  var p=state.perfil||{}, q=+p.quincena||0, s=+(p.sueldoLiquido||p.sueldoRestante)||0, rec=0; try{ rec=sueldoRecibidoMes56(mesLocal()); }catch(e){}
+  var body=document.getElementById('kits-modal-body'), m=document.getElementById('kits-modal'); if(!body||!m) return;
+  body.innerHTML='<div class="fe76 fe76-eq">'+_cab76('EQ','Pago de sueldo','sueldo','ok','Siempre llega a Banco Guayaquil')
+    +(rec>0?aviso69('bien','Este mes ya recibiste '+fmt$(rec),'Registra solo lo que todavía no has anotado.',{icon:'check'}):'')
+    +'<div class="fe76-lb">¿Qué te pagaron?</div><div class="fe76-pg">'
+    +'<button type="button" onclick="qaIngresoEQTipo(\'quincena\')"><span class="pe76-i t76-ok">'+ic46('coins',20)+'</span><b>Quincena</b><small>'+(q>0?fmt$(q)+' según tu perfil':'Monto del perfil')+'</small></button>'
+    +'<button type="button" onclick="qaIngresoEQTipo(\'sueldo\')"><span class="pe76-i t76-info">'+ic46('sueldo',20)+'</span><b>Fin de mes</b><small>'+(s>0?fmt$(s)+' según tu perfil':'Monto del perfil')+'</small></button>'
+    +'</div></div>';
+  var t=m.querySelector('.modal-title'); if(t) t.textContent='Gastos de ruta'; m.classList.add('fe76-modal');
+}
+
+/* Comisiones AGROLEON: misma ventana, más clara */
+_w43('showComisionAgModal',function(r,coms){
+  var body=document.getElementById('kits-modal-body'); if(!body||!coms) return;
+  var tot=0; coms.forEach(function(c){ tot+=+c.valor||0; });
+  var lbls=body.querySelectorAll('label'), sel=body.querySelector('#qa-com-cuenta'), btn=body.querySelector('.btn-main'); if(!lbls.length||!sel||!btn) return;
+  var w=document.createElement('div'); w.className='fe76 fe76-ag';
+  w.innerHTML=_cab76('AG','Comisión','estrella','ok','Marca las que AGROLEON ya te pagó')+'<div class="fe76-lb">Comisiones de tu perfil</div><div class="fe76-cm"></div>';
+  var cm=w.querySelector('.fe76-cm');
+  [].forEach.call(lbls,function(l){ l.removeAttribute('style'); l.className='cm76'; [].forEach.call(l.querySelectorAll('[style]'),function(x){ if(x.tagName!=='INPUT') x.removeAttribute('style'); }); var a=l.querySelector('input[type=text]'); if(a){ a.removeAttribute('style'); a.className='cm76-v'; } var c=l.querySelector('input[type=checkbox]'); if(c){ c.removeAttribute('style'); c.className='cm76-c'; } cm.appendChild(l); });
+  var fr=sel.closest('.form-row'); var lb=document.createElement('div'); lb.className='fe76-lb'; lb.textContent='Te pagaron en'; w.appendChild(lb); if(fr){ fr.removeAttribute('style'); fr.className='fe76-sel'; var fl=fr.querySelector('.form-label'); if(fl) fl.remove(); w.appendChild(fr); }
+  btn.removeAttribute('style'); btn.className='btn-main fe76-ok listo'; btn.textContent='Registrar comisión'; w.appendChild(btn);
+  body.innerHTML=''; body.appendChild(w);
+  var t=document.querySelector('#kits-modal .modal-title'); if(t) t.textContent='Gastos de ruta';
+  document.getElementById('kits-modal').classList.add('fe76-modal');
+});
+
+_w43('quickAction',function(r,type){
+  if(FORM76[type]) form76(type);
+  else if(type==='ingreso_eq') ingresoEQ76();
+  var m=document.getElementById('kits-modal'); if(!m) return;
+  if(type==='ecuaquimica_panel'||type==='agroleon_panel'){ var t=m.querySelector('.modal-title'); if(t) t.textContent='Gastos de ruta'; }
+});
+_w43('closeKitsModal',function(){ var m=document.getElementById('kits-modal'); if(m) setTimeout(function(){ if(!m.classList.contains('open')||!document.querySelector('#kits-modal-body .fe76')) m.classList.remove('fe76-modal'); },400); });
+
+/* Montos con centavos pequeños, como en el resto de la app */
+if(typeof CENT73==='string') CENT73+=',.pe76-v';
 
 </script>
 <script>
