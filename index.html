@@ -4081,6 +4081,7 @@ html.priv51 .pm77-n,html.priv51 .pm75-n{filter:blur(8px)}
 
 /* ══ v7.7 Guaco ══ */
 #widget-salud.gq78-w{position:relative}
+#gq78-card,#gq78-mini .gq78-mp,.gq78-mpet,#gq78-pf .gq78-pfp{contain:layout style;will-change:transform;transform:translateZ(0);isolation:isolate}
 #gq78-card{position:absolute;right:4px;top:50%;width:92px;height:92px;margin-top:-46px;z-index:2;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:20px}
 #gq78-card:focus-visible{outline:2px solid #a78bfa;outline-offset:-2px}
 #gq78-card svg,#gq78-mini svg,#gq78-m svg{display:block;width:100%;height:100%}
@@ -4767,7 +4768,7 @@ var BASE_BALANCES={'Efectivo':0,'Banco Pichincha':0,'Jardín Azuayo':0,'Banco Gu
    NÚCLEO v3.3 — almacenamiento, dinero, clasificación de flujos,
    respaldo y seguridad
    ══════════════════════════════════════════════════════════════ */
-var APP_VERSION='7.7.1';
+var APP_VERSION='7.7.2';
 var STORE_KEY='finanzas_jr_v4';          // formato actual (todo el historial)
 var STORE_KEY_V3='finanzas_javier_v3';   // formato anterior (se conserva como respaldo)
 var STORE_KEY_PREV='finanzas_jr_v4_antes_import'; // copia automática antes de importar
@@ -14295,7 +14296,7 @@ function _cssClaro46(){ if(_T46.css) return _T46.css; var out=[];
   return (_T46.css=out.join('\n')); }
 function _bgSat46(el){ for(var k=0;el&&el.nodeType===1&&k<5;k++,el=el.parentElement){ var cs=getComputedStyle(el), r=_sat46(cs.backgroundColor+' '+cs.backgroundImage); if(r) return r; var bc=_parse46(cs.backgroundColor); if(bc&&bc.a>0.9) return false; } return false; }
 function _t46arbol(root){
-  if(!root||root.nodeType!==1) return;
+  if(!root||root.nodeType!==1) return; if(root.closest&&root.closest('.gq,#gq78-card,#gq78-mini,#gq78-defs,.gq78-mp')) return;
   var els=[root].concat([].slice.call(root.querySelectorAll('[style],[fill],[stroke],[stop-color]'))), tareas=[];
   els.forEach(function(el){
     if(el.closest&&el.closest('.credit-card,.cu-card,#splash46,.gq,#gq78-defs')) return;
@@ -18434,6 +18435,9 @@ function svg78(p){
   var v=gqVals78(p); v.dDicho='none';
   return GQ78_TPL.replace(/\{\{(\w+)\}\}/g,function(m,k){ return k in v?(k==='monto'||k==='aria'?esc(v[k]):v[k]):''; });
 }
+function podar78(root){ if(!root) return; [].slice.call(root.querySelectorAll('svg.gq')).forEach(function(sv){
+  [].slice.call(sv.querySelectorAll('[display="none"]')).forEach(function(e){ e.remove(); });
+  [].slice.call(sv.querySelectorAll('.extra')).forEach(function(e){ if(e.isConnected&&getComputedStyle(e).display==='none') e.remove(); }); }); }
 function defs78(){ if(document.getElementById('gq78-defs')) return; var d=document.createElement('div'); d.id='gq78-defs'; d.setAttribute('aria-hidden','true');
   d.innerHTML='<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden">'+GQ78_DEFS+'</svg>'; document.body.appendChild(d); }
 
@@ -18515,7 +18519,7 @@ function cardPintar78(acc,extra){ var w=document.getElementById('widget-salud');
   var a=acc||(noche78()?'dormir':''), md=mood78(), p={mood:md,accion:a,size:92,monto:extra&&extra.m||'',fecha:extra&&extra.fecha||'navidad'};
   var key=md+'|'+a+'|'+p.monto+'|'+p.fecha+'|'+(extra&&extra.t||'');
   el.setAttribute('aria-label','Tu guacamayo '+nom78()+'. Toca para que te hable.');
-  if(key!==GQ78.cardKey){ GQ78.cardKey=key; el.innerHTML=svg78(p); } }
+  if(key!==GQ78.cardKey){ GQ78.cardKey=key; el.innerHTML=svg78(p); podar78(el); } pausa78(); }
 var _ct78=null;
 function jugarCard78(r){ clearTimeout(_ct78); GQ78.cardAcc=true; cardPintar78(r.a,{m:r.m,fecha:r.fecha,t:Date.now()}); if(r.f) decir78(r.f,DUR78[r.a]||3600);
   _ct78=setTimeout(function(){ GQ78.cardAcc=false; cardPintar78(); },DUR78[r.a]||3600); }
@@ -18528,24 +18532,28 @@ function decir78(t,ms){ var w=document.getElementById('widget-salud'); if(!w||!t
   b.innerHTML='<b>'+esc(nom78())+'</b>'+esc(t); var r=w.getBoundingClientRect();
   b.style.right=Math.max(12,innerWidth-r.right+8)+'px'; b.style.bottom=Math.max(12,innerHeight-r.top+8)+'px';
   b.classList.remove('on'); void b.offsetWidth; b.classList.add('on'); clearTimeout(_dt78); _dt78=setTimeout(function(){ b.classList.remove('on'); },ms||4200); }
+function enInicio78(){ var w=document.getElementById('widget-salud'); if(!w||!w.offsetParent) return false; var sc=document.getElementById('screen-home'); if(sc&&getComputedStyle(sc).display==='none') return false;
+  return !document.querySelector('#salud-modal.open,.screen.active:not(#screen-home),.modal-overlay.open'); }
+function pausa78(){ var c=document.getElementById('gq78-card'); if(!c) return; c.classList.toggle('gq78-paus',!(GQ78.visible&&enInicio78())); }
+['goTo','goBack','goHome','tabIr','openSaludModal','closeSaludModal'].forEach(function(f){ _w43(f,function(){ setTimeout(pausa78,450); }); });
 function obs78(w){ if(GQ78.io||!window.IntersectionObserver) return;
-  GQ78.io=new IntersectionObserver(function(es){ es.forEach(function(e){ GQ78.visible=e.isIntersecting; var c=document.getElementById('gq78-card'); if(c) c.classList.toggle('gq78-paus',!e.isIntersecting);
-    if(e.isIntersecting&&GQ78.pend&&!GQ78.busy){ var r=GQ78.pend; GQ78.pend=null; setTimeout(function(){ if(cardVisible78()) jugarCard78(r); },350); } }); },{threshold:0.6});
+  GQ78.io=new IntersectionObserver(function(es){ es.forEach(function(e){ GQ78.visible=e.isIntersecting; pausa78();
+    if(e.isIntersecting&&GQ78.pend&&!GQ78.busy){ var r=GQ78.pend; GQ78.pend=null; setTimeout(function(){ if(cardVisible78()) jugarCard78(r); },350); } }); },{threshold:0.3});
   GQ78.io.observe(w); }
 
 /* ── Mini Guaco flotante: llega volando desde la derecha, hace su reacción, se queda un rato y se va ── */
 var VUELO78=1400, QUEDA78=2800, _mt78=null, _ma78=null;
 function miniTotal78(dur){ return (rm78()?0:VUELO78)+(dur||3600)+QUEDA78+500; }
 function miniSale78(){ var el=document.getElementById('gq78-mini'); if(!el||!el.classList.contains('on')) return; clearTimeout(_mt78);
-  el.classList.add('sale'); _mt78=setTimeout(function(){ el.classList.remove('on','sale','llego','volando'); },480); }
+  el.classList.add('sale'); _mt78=setTimeout(function(){ el.classList.remove('on','sale','llego','volando'); el.innerHTML=''; },480); }
 function mini78(r,dur){ var el=document.getElementById('gq78-mini');
   if(!el){ el=document.createElement('div'); el.id='gq78-mini'; el.setAttribute('role','status'); el.addEventListener('click',miniSale78); document.body.appendChild(el); }
   clearTimeout(_mt78); if(_ma78){ try{ _ma78.cancel(); }catch(e){} _ma78=null; }
   var md=mood78();
   el.innerHTML='<div class="gq78-mp">'+svg78({mood:md,accion:'vuelo',size:96})+'</div>'+(r.f?'<div class="gq78-mb"><b>'+esc(nom78())+'</b>'+esc(r.f)+'</div>':'');
-  el.classList.remove('sale','llego'); el.classList.add('on','volando');
+  el.classList.remove('sale','llego'); el.classList.add('on','volando'); podar78(el);
   var mp=el.querySelector('.gq78-mp');
-  function llegar(){ _ma78=null; el.classList.remove('volando'); mp.innerHTML=svg78({mood:md,accion:r.a,size:96,monto:r.m||'',fecha:r.fecha||'navidad'}); el.classList.add('llego');
+  function llegar(){ _ma78=null; el.classList.remove('volando'); mp.innerHTML=svg78({mood:md,accion:r.a,size:96,monto:r.m||'',fecha:r.fecha||'navidad'}); podar78(mp); el.classList.add('llego');
     _mt78=setTimeout(miniSale78,(dur||3600)+QUEDA78); }
   if(rm78()||!mp.animate){ llegar(); return; }
   var b=mp.getBoundingClientRect(), cx=b.left+b.width/2, cy=b.top+b.height/2, dx=innerWidth+60-cx, dy=innerHeight*0.45-cy;
@@ -18601,7 +18609,7 @@ _w43('openSaludModal',function(){ try{ defs78(); var box=document.getElementById
   var md=mood78(), est={radiante:'radiante',contenta:'contento',pensativa:'pensativo',decaida:'decaído, pero recuperándose',enferma:'malito'}[md];
   var h='<div id="gq78-m"><div class="gq78-mh"><div class="gq78-mpet" role="button" tabindex="0" aria-label="Toca a '+esc(nom78())+' para que te hable" onclick="gqModalHabla78()">'+svg78({mood:md,accion:noche78()?'dormir':'',size:132})+'</div>'
     +'<div class="gq78-mt"><b>'+esc(nom78())+' está '+est+'</b><p id="gq78-mfr">'+esc(habla78(md))+'</p><span>Tócalo para que te diga algo más</span></div></div></div>';
-  var hero=box.querySelector('.sl61-hero'); if(hero) hero.insertAdjacentHTML('afterend',h); else box.insertAdjacentHTML('afterbegin',h);
+  var hero=box.querySelector('.sl61-hero'); if(hero) hero.insertAdjacentHTML('afterend',h); else box.insertAdjacentHTML('afterbegin',h); podar78(document.getElementById('gq78-m'));
 }catch(e){ console.warn('gq78',e); } });
 function gqModalHabla78(){ var p=document.getElementById('gq78-mfr'); if(p) p.textContent=habla78(); }
 
@@ -18613,7 +18621,7 @@ function pf78(){ var box=document.getElementById('perfil-content'); if(!box) ret
     +'<button class="gq78-sw" role="switch" aria-checked="'+(c.reac?'true':'false')+'" onclick="gqSw78(\'reac\',this)"><span>Reacciones al registrar</span><i></i></button>'
     +'<button class="gq78-sw" role="switch" aria-checked="'+(c.ver?'true':'false')+'" onclick="gqSw78(\'ver\',this)"><span>Mostrar a '+esc(nom78())+' en Inicio</span><i></i></button></div>';
   var ref=[].slice.call(box.querySelectorAll('.glass-card')).find(function(z){ return /Mis categor/.test(z.textContent); })||[].slice.call(box.querySelectorAll('.glass-card')).find(function(z){ return /Respaldo de tus datos/.test(z.textContent); });
-  if(ref) box.insertBefore(card,ref); else box.appendChild(card); }
+  if(ref) box.insertBefore(card,ref); else box.appendChild(card); podar78(card); }
 _w43('renderPerfil',function(){ try{ pf78(); }catch(e){ console.warn('gq78',e); } });
 function gqNombre78(v){ var c=cfg78(); c.nombre=String(v||'').trim().slice(0,16)||'Guaco'; saveState(); GQ78.cardKey=''; cardPintar78(); try{ pf78(); }catch(e){} }
 function gqSw78(k,b){ var c=cfg78(); c[k]=!c[k]; b.setAttribute('aria-checked',c[k]?'true':'false'); saveState(); GQ78.cardKey=''; cardPintar78(); }
