@@ -1,4 +1,4 @@
-const CACHE = 'finanzas-jr-v114-7.6.0';
+const CACHE = 'finanzas-jr-v115-7.7.0';
 const PAGINA = './index.html';
 const EXTRAS = ['./manifest.json', './apple-touch-icon.png', './icon-192.png', './icon-512.png'];
 const ESPERA_RED = 3500; // ms: con señal débil, pasado este tiempo se abre la copia guardada
