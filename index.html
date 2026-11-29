@@ -3513,6 +3513,7 @@ html.priv51 .pe76-v,html.priv51 .pe76-mes b,html.priv51 .pe76-m em,html.priv51 .
 @media (prefers-reduced-motion:reduce){.fe76-sg button,.cc76,.cc76-ok,.fe76-pg button{transition:none}}
 .fe76-sel select{height:46px;padding:0 14px;border-radius:14px;border:.5px solid var(--card-b);background:var(--card);color:var(--ink);font:600 15px -apple-system,system-ui,sans-serif;text-align:left;text-align-last:left}
 .fe76-emp .lg76{max-width:96px}
+#isla60.on.oc76{opacity:0!important;transform:translate(-50%,-12px) scale(.85)!important;pointer-events:none!important}
 
 </style>
 </head>
@@ -4142,7 +4143,7 @@ var BASE_BALANCES={'Efectivo':0,'Banco Pichincha':0,'Jardín Azuayo':0,'Banco Gu
    NÚCLEO v3.3 — almacenamiento, dinero, clasificación de flujos,
    respaldo y seguridad
    ══════════════════════════════════════════════════════════════ */
-var APP_VERSION='7.5.1';
+var APP_VERSION='7.5.2';
 var STORE_KEY='finanzas_jr_v4';          // formato actual (todo el historial)
 var STORE_KEY_V3='finanzas_javier_v3';   // formato anterior (se conserva como respaldo)
 var STORE_KEY_PREV='finanzas_jr_v4_antes_import'; // copia automática antes de importar
@@ -17454,6 +17455,18 @@ _w43('closeKitsModal',function(){ var m=document.getElementById('kits-modal'); i
 
 /* Montos con centavos pequeños, como en el resto de la app */
 if(typeof CENT73==='string') CENT73+=',.pe76-v';
+
+/* ── 1b. La cápsula "Hoy" se esconde mientras hay una ventana abierta y vuelve al cerrarla ── */
+function tapada76(){
+  var x=innerWidth/2, ys=[innerHeight*0.5,innerHeight*0.72];
+  for(var i=0;i<ys.length;i++){ var e=document.elementFromPoint(x,ys[i]); if(!e) continue;
+    if(e.closest('#screen-home')||e.closest('#isla60')||e.closest('#tabbar')||e.closest('.edge60')) continue; return true; }
+  return false; }
+function islaRevisa76(){ var el=document.getElementById('isla60'); if(!el) return;
+  if(!el.classList.contains('on')){ el.classList.remove('oc76'); return; }
+  el.classList.toggle('oc76',tapada76()); }
+setInterval(islaRevisa76,250);
+_w43('scrollHome60',function(){ islaRevisa76(); });
 
 </script>
 <script>
