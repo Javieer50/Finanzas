@@ -4056,6 +4056,43 @@ html.t-claro .qz85-o{border-color:rgba(28,24,54,.15);background:#fff}html.t-clar
 .rt85 b{display:block;font-size:14.5px}
 .rt85 small{display:block;margin-top:2px;font-size:12.5px;line-height:1.4;opacity:.7}
 
+
+
+.widget-area.wa90 #home-hoy54{margin-bottom:0}
+.widget-area.wa90 #home-hoy54 .hy54,.widget-area.wa90 #home-hoy54>.h46-card,.widget-area.wa90 #home-hoy54>div:first-child{border-bottom-left-radius:0!important;border-bottom-right-radius:0!important}
+.widget-area.wa90 #home-anillos60{margin-top:0!important}
+.widget-area.wa90 #home-anillos60>*{border-top-left-radius:0!important;border-top-right-radius:0!important;border-top:1px solid rgba(255,255,255,.06)!important;margin-top:0!important}
+html.t-claro .widget-area.wa90 #home-anillos60>*{border-top-color:rgba(28,24,54,.07)!important}
+#home-anillos60 .an60-h,#home-anillos60 .h46-t{display:none}
+.oc90{display:none!important}
+
+.pt90-h{display:flex;align-items:baseline;justify-content:space-between;margin:2px 4px 8px}
+.pt90-h b{font-size:17px;font-weight:750}
+.pt90-m{border:0;background:none;padding:4px 0;color:var(--act82);font:inherit;font-size:13.5px;font-weight:650;cursor:pointer}
+.pt90>.h46-card+.h46-card{margin-top:8px}
+
+.sl90{display:flex!important;align-items:center;gap:14px;width:100%;text-align:left;color:inherit;font:inherit;cursor:pointer}
+.sl90-n{display:flex;width:52px;height:52px;flex:none;border-radius:50%;align-items:center;justify-content:center;font-family:var(--num);font-size:21px;font-weight:800;box-shadow:inset 0 0 0 3px currentColor}
+.sl90-n.bien{color:#34d399}.sl90-n.atento{color:#fbbf24}.sl90-n.mal{color:#ff453a}.sl90-n.neu{color:rgba(255,255,255,.5)}
+html.t-claro .sl90-n.bien{color:#0f8a5f}html.t-claro .sl90-n.atento{color:#b45309}html.t-claro .sl90-n.mal{color:#d92d20}
+.sl90-t{flex:1;min-width:0}
+.sl90-t b{display:block;font-size:15px}
+.sl90-t small{display:block;margin-top:2px;font-size:12.5px;opacity:.6}
+.sl90>svg{opacity:.4}
+.cm90{display:flex!important;align-items:center;justify-content:center;gap:8px}
+
+.lb90{display:flex!important;align-items:center;justify-content:space-between;gap:12px;width:100%;margin-bottom:14px;padding:14px 16px!important;text-align:left;color:inherit;font:inherit;cursor:pointer}
+.lb90 small{display:block;font-size:12.5px;opacity:.6}
+.lb90 b{display:block;font-size:24px;font-weight:800;margin-top:2px}
+.lb90 b.neg{color:var(--out82)}
+.lb90 em{display:flex;align-items:center;gap:2px;font-style:normal;font-size:12.5px;font-weight:650;color:var(--act82);text-align:right}
+
+.h90{margin-top:4px}
+.h90 .mx-r{width:100%}
+.widget-area.wa90 #home-anillos60>.h46-h{display:none!important}
+.widget-area.wa90 #home-anillos60{margin-top:0!important}
+.widget-area.wa90 #home-anillos60>.an60{margin-top:-1px!important}
+
 </style>
 </head>
 <body>
@@ -4682,7 +4719,7 @@ var CUENTA_COLORS={'Efectivo':'#ffd60a','Banco Pichincha':'#3a8eff','Jardín Azu
 var BASE_BALANCES={'Efectivo':0,'Banco Pichincha':0,'Jardín Azuayo':0,'Banco Guayaquil':0}; // los saldos base reales vienen de tus datos guardados
 
 
-var APP_VERSION='8.3.0';
+var APP_VERSION='9.0.0';
 var STORE_KEY='finanzas_jr_v4';          // formato actual (todo el historial)
 var STORE_KEY_V3='finanzas_javier_v3';   // formato anterior (se conserva como respaldo)
 var STORE_KEY_PREV='finanzas_jr_v4_antes_import'; // copia automática antes de importar
@@ -19152,6 +19189,85 @@ try{ var z85=INI82.find(function(q){ return q[0]==='home-eco81'; }); if(z85) z85
 var _filas74_85=filasMas74; filasMas74=function(){ var D=_filas74_85.apply(this,arguments); try{ var E=esc85(), n=Object.keys(E.hechas).length, t=lecciones85().length;
     D.R.esc={g:'apr',ic:'book',t:'Escuela financiera',s:n?n+' de '+t+' lecciones · '+reto85().R.t:'9 lecciones de 2 minutos · reto de la semana',tono:'neu',kw:'escuela aprender lecciones quiz reto semana educacion financiera',k:'esc',punto:null};
     D.R.sim={g:'apr',ic:'bars',t:'¿Qué pasa si…?',s:'Ahorro con interés, contado o crédito, mes sin comisión',tono:'neu',kw:'simulador que pasa si poliza interes ahorro credito contado comision',k:'sim',punto:null}; }catch(e){} return D; };
+
+
+
+
+ 
+var TIT90={dashboard:'Control del mes',analisis:'Detalle del mes',estad:'Gráficos',oblig:'Pagos fijos',perfil:'Mi perfil',nueva:'Nuevo movimiento',eco:'Mi economía',esc:'Aprender',glos:'Aprender',credito:'Crédito',deudas:'Deudas',reimb:'Mi trabajo',comision:'Mi trabajo'};
+function titulos90(){ Object.keys(TIT90).forEach(function(s){ var t=document.querySelector('#screen-'+s+' > .nav-header .nav-title'); if(t&&t.textContent!==TIT90[s]) t.textContent=TIT90[s]; }); }
+
+ 
+HUBS46.debo=[['deudas','Deudas'],['credito','Crédito']];
+HUBS46.trabajo=[['reimb','Reembolsos'],['comision','Comisión'],['kits','KITS']];
+HUBS46.ana=[['eco','Resumen'],['analisis','Detalle'],['estad','Gráficos']];
+HUBS46.apr=[['esc','Lecciones'],['glos','Glosario']];
+HUB_DE46={}; Object.keys(HUBS46).forEach(function(k){ HUBS46[k].forEach(function(p){ HUB_DE46[p[0]]=k; }); });
+_w43('renderScreen',function(r,s){ try{ titulos90(); hubSeg46(s); }catch(e){} if(s==='analisis') setTimeout(function(){ try{ libreCard90(); }catch(e){} },60); if(s==='sim') setTimeout(function(){ try{ tabAlcanza90(); }catch(e){} },30); });
+_w43('updateDock',function(){ try{ titulos90(); }catch(e){} });
+
+ 
+function libreCard90(){ var box=document.querySelector('#screen-analisis .scroll-content'); if(!box) return; var v=null;
+  try{ var keep=state.currentScreen; renderDashboard(); state.currentScreen=keep; var vv=document.querySelector('#screen-dashboard .cc-hero .cc-hero-val'); v=vv?vv.textContent.trim():null; }catch(e){}
+  var el=document.getElementById('lb90'); if(!el){ el=document.createElement('button'); el.id='lb90'; el.type='button'; el.className='cc-card lb90'; el.onclick=function(){ goTo('dashboard'); };
+    var ref=box.querySelector('.lt82')?box.querySelector('.lt82').nextSibling:box.firstChild; box.insertBefore(el,ref); }
+  el.innerHTML='<span><small>Libre después de pagar todo el mes</small><b class="n82 '+(v&&/−|-/.test(v)?'neg':'')+'">'+(v||'—')+'</b></span><em>Ver el control del mes '+ic46('chev',13)+'</em>'; }
+
+ 
+(function(){ var f=window.renderEco81; if(typeof f!=='function') return; window.renderEco81=function(){ var r=f.apply(this,arguments);
+  try{ var box=document.getElementById('eco-content'); if(box&&!box.querySelector('.sl90')){ var S=calcSaludFinanciera(), sc=S&&S.score!=null?S.score:null;
+      if(sc==null){ var a=state.saludHistorico||{}, k=Object.keys(a).sort().pop(); sc=k?a[k]:null; }
+      var est=sc==null?'Sin datos':sc>=70?'Buena':sc>=50?'Atención':'Riesgo', col=sc==null?'neu':sc>=70?'bien':sc>=50?'atento':'mal';
+      box.insertAdjacentHTML('afterbegin','<button type="button" class="cc-card e81 sl90" onclick="openSaludModal()"><span class="sl90-n '+col+'">'+(sc==null?'—':sc)+'</span><span class="sl90-t"><b>Salud financiera · '+est+'</b><small>Tu nota de 0 a 100. Toca para ver qué la sube.</small></span>'+ic46('chev',15)+'</button>'); }
+    var c=box&&box.querySelector('.c84'); if(c&&!c.querySelector('.cm90')) c.insertAdjacentHTML('beforeend','<button class="e81-b sec cm90" onclick="abrirCierre(\''+(eco81().carta84||ymAdd(mesLocal(),-1))+'\')">'+ic46('download',15)+' Guardar la imagen del mes</button>'); }catch(e){}
+  return r; }; })();
+
+ 
+function tabAlcanza90(){ var box=document.getElementById('sim-content'); if(!box) return; var seg=box.querySelector('.s85-t'); if(!seg||seg.querySelector('[data-a90]')) return;
+  seg.insertAdjacentHTML('beforeend','<button data-a90="1" class="'+(SIM85.tab==='alcanza'?'on':'')+'" onclick="SIM85.tab=\'alcanza\';pintarSim85()">¿Me alcanza?</button>');
+  if(SIM85.tab==='alcanza'){ [].forEach.call(seg.querySelectorAll('button'),function(b){ b.classList.toggle('on',!!b.dataset.a90); }); var card=box.querySelector('.cc-card'); var h='<div class="cc-card e81"><div class="e81-m">Antes de comprar algo, mira si con ese gasto todavía llegas a tu próximo cobro, día por día.</div><button class="e81-b" onclick="abrirMeAlcanza70()">Simular una compra</button></div>';
+    if(card) card.outerHTML=h; else seg.insertAdjacentHTML('afterend',h); } }
+(function(){ var f=window.pintarSim85; if(typeof f!=='function') return; window.pintarSim85=function(){ var t=SIM85.tab; if(t==='alcanza') SIM85.tab='ahorro'; var r=f.apply(this,arguments); SIM85.tab=t; try{ tabAlcanza90(); }catch(e){} return r; }; })();
+
+ 
+GRUPOS74.length=0;
+[['dinero','Mi dinero',['cuentas','deudas','oblig','plan']],['trabajo','Mi trabajo',['reimb','comision','kits']],['ent','Entender y aprender',['eco','esc','sim']],['aj','Ajustes',['perfil','apariencia','respaldos','cats','revisa']]].forEach(function(g){ GRUPOS74.push(g); });
+ACC74.deudas=function(){ goTo('deudas'); }; ACC74.eco=function(){ goTo('eco'); }; ACC74.esc=function(){ goTo('esc'); };
+ACC74.apariencia=function(){ apariencia90(); }; ACC74.respaldos=function(){ respaldos90(); };
+var _filas74_90=filasMas74; filasMas74=function(){ var D=_filas74_90.apply(this,arguments), R=D.R;
+  try{ var ub=(userCreditos||[])[0], dt=_t74(deudasTotales,{personales:0});
+    R.deudas=Object.assign({},R.deudas,{t:'Deudas y crédito',s:(dt.personales>0.004?'Debes '+fmt$(dt.personales)+' a personas · ':'')+(ub?'Crédito: '+fmt$(ub.deuda)+' de '+fmt$(ub.limite):'Sin crédito'),kw:(R.deudas.kw||'')+' credito linea avance cuota jardin azuayo '+((R.credito||{}).kw||''),punto:R.deudas.punto||(R.credito||{}).punto||null,tono:(R.credito||{}).tono==='bad'||R.deudas.tono==='bad'?'bad':R.deudas.tono});
+    R.oblig=Object.assign({},R.oblig,{t:'Pagos fijos',kw:(R.oblig.kw||'')+' obligaciones arriendo detectados '+((R.fijos||{}).kw||''),punto:R.oblig.punto||(R.fijos||{}).punto||null});
+    R.reimb=Object.assign({},R.reimb,{kw:(R.reimb.kw||'')+' facturas reporte '+((R.facturas||{}).kw||'')});
+    R.eco=Object.assign({},R.eco,{t:'Mi economía',s:R.eco?R.eco.s:'',kw:((R.eco||{}).kw||'')+' salud analisis graficos control detalle cierre carta mes '+((R.analisis||{}).kw||'')+' '+((R.salud||{}).kw||'')+' '+((R.cierre||{}).kw||''),punto:(R.salud||{}).punto||(R.eco||{}).punto||null});
+    R.esc=Object.assign({},R.esc,{t:'Aprender',s:R.esc?R.esc.s.replace(/ · reto de la semana$/,'')+' · glosario':'',kw:((R.esc||{}).kw||'')+' '+((R.glos||{}).kw||'')});
+    R.sim=Object.assign({},R.sim,{s:'Ahorro con interés, contado o crédito, sin comisión, ¿me alcanza?',kw:((R.sim||{}).kw||'')+' '+((R.alcanza||{}).kw||'')+' me alcanza compra'});
+    var tm=R.tema||{}; R.apariencia={g:'aj',ic:'sun',t:'Apariencia e Inicio',s:(tm.s||'Tema')+' · ordenar tarjetas de Inicio',tono:'neu',kw:(tm.kw||'')+' '+((R.inicio||{}).kw||'')+' tema oscuro claro inicio tarjetas',k:'apariencia',punto:null};
+    var nb=R.nube||{}, ar=R.archivo||{}; R.respaldos={g:'aj',ic:'cloud',t:'Respaldos',s:ar.s||'Copias de tus datos',tono:nb.tono==='bad'||ar.tono==='bad'?'bad':(nb.tono==='warn'||ar.tono==='warn'?'warn':'neu'),kw:[(R.copias||{}).kw,nb.kw,ar.kw,'respaldo copia nube archivos exportar restaurar'].join(' '),k:'respaldos',punto:(R.copias||{}).punto||nb.punto||ar.punto||null};
+    Object.keys(R).forEach(function(k){ R[k].k=k; }); }catch(e){ console.warn('mas90',e); }
+  return D; };
+ 
+_w43('renderMas',function(){ var f=document.querySelector('#mas-content .mf74'); if(f) f.remove(); });
+function hoja90(id,titulo,filas){ var ov=_modalBase(id,titulo,'<div class="mx-l h90">'+filas.map(function(f,i){ return '<button class="mx-r mr74" data-i="'+i+'"><span class="mx-i t74-neu">'+ic46(f[0],19)+'</span><span class="mx-t"><b>'+f[1]+'</b><small>'+esc(f[2]||'')+'</small></span><span class="mx-c">'+ic46('chev',16)+'</span></button>'; }).join('')+'</div>');
+  ov.querySelector('.h90').addEventListener('click',function(e){ var b=e.target.closest('[data-i]'); if(!b) return; ov.remove(); try{ filas[+b.dataset.i][3](); }catch(er){} }); return ov; }
+function respaldos90(){ var R=(filasMas74()||{}).R||{};
+  hoja90('rs90m','Respaldos',[['history','Copias automáticas',(R.copias||{}).s,function(){ abrirCopias70(); }],['cloud','Respaldo en la nube',(R.nube||{}).s,function(){ nubeAjustes(); }],['download','Guardar copia en Archivos',(R.archivo||{}).s,function(){ exportarDatos(); }]]); }
+function apariencia90(){ var R=(filasMas74()||{}).R||{};
+  hoja90('ap90m','Apariencia e Inicio',[['sun','Tema',(R.tema||{}).s,function(){ temaModal(); }],['sliders','Tarjetas de Inicio','Ordena y elige qué ver',function(){ personalizar82(); }]]); }
+
+ 
+try{ INI82.length=0; [['home-eco81','Para ti hoy','bell'],['home-atajos','Atajos','bolt'],['home-semana','Esta semana','cal'],['ma70b','¿Me alcanza? (opcional)','scale'],['home-plan','Tu ahorro (opcional)','shield'],['widget-salud','Salud financiera (opcional)','heart']].forEach(function(z){ INI82.push(z); }); }catch(e){}
+function ini90(){ var x=X(); if(x.ini90) return; var o=ini82(); ['ma70b','home-plan','widget-salud'].forEach(function(k){ if(o.ocultos.indexOf(k)<0) o.ocultos.push(k); }); o.orden=INI82.map(function(z){ return z[0]; }); x.ini90=1; }
+ 
+var PARA90_ABRE=false;
+function prioridad90(el){ var t=el.textContent||''; if(/Hoy tocaba tu cuota/.test(t)) return 1; if(/Llegó tu carta/.test(t)) return 2; if(/Cierre de/.test(t)) return 3; if(el.classList.contains('nav80')) return 4; if(/semana pasada/.test(t)) return 5; if(el.classList.contains('rt85')) return 6; return 7; }
+(function(){ var f=window.htmlCierreHome81; if(typeof f!=='function') return; window.htmlCierreHome81=function(){ var h=f.apply(this,arguments)||''; try{ h+=htmlNav80()||''; }catch(e){}
+  var tmp=document.createElement('div'); tmp.innerHTML=h; var L=[].slice.call(tmp.children).filter(function(e){ return e.classList.contains('h46-card'); }); if(!L.length) return '';
+  L.sort(function(a,b){ return prioridad90(a)-prioridad90(b); }); var out='<div class="pt90"><div class="pt90-h"><b>Para ti hoy</b>'+(L.length>1?'<button type="button" class="pt90-m" onclick="PARA90_ABRE=!PARA90_ABRE;updateHomeWidget()">'+(PARA90_ABRE?'Ver menos':L.length-1+' más')+'</button>':'')+'</div>';
+  out+=L.map(function(e,i){ if(i>0&&!PARA90_ABRE) return ''; return e.outerHTML; }).join('')+'</div>'; return out; }; })();
+_w43('updateHomeWidget',function(){ try{ var s61=document.getElementById('home-sueldo61'), wb=document.querySelector('#screen-home .widget-balance'), hy=document.getElementById('home-hoy54'), an=document.getElementById('home-anillos60'); if(s61) s61.style.order=-4; if(wb) wb.style.order=-3; if(hy) hy.style.order=-2; if(an) an.style.order=-1; }catch(e){} try{ ini90(); var n=document.getElementById('home-nav80'); if(n) n.classList.add('oc90'); var w=document.querySelector('#screen-home .widget-area'); if(w) w.classList.add('wa90'); }catch(e){} });
+ 
+try{ Object.keys(HUB_DE46).forEach(function(s){ SIN_LT82[s]=1; }); }catch(e){}
 
 </script>
 <script>
