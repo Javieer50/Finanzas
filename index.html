@@ -4719,7 +4719,7 @@ var CUENTA_COLORS={'Efectivo':'#ffd60a','Banco Pichincha':'#3a8eff','Jardín Azu
 var BASE_BALANCES={'Efectivo':0,'Banco Pichincha':0,'Jardín Azuayo':0,'Banco Guayaquil':0}; // los saldos base reales vienen de tus datos guardados
 
 
-var APP_VERSION='9.0.0';
+var APP_VERSION='9.0.1';
 var STORE_KEY='finanzas_jr_v4';          // formato actual (todo el historial)
 var STORE_KEY_V3='finanzas_javier_v3';   // formato anterior (se conserva como respaldo)
 var STORE_KEY_PREV='finanzas_jr_v4_antes_import'; // copia automática antes de importar
@@ -19268,6 +19268,8 @@ function prioridad90(el){ var t=el.textContent||''; if(/Hoy tocaba tu cuota/.tes
 _w43('updateHomeWidget',function(){ try{ var s61=document.getElementById('home-sueldo61'), wb=document.querySelector('#screen-home .widget-balance'), hy=document.getElementById('home-hoy54'), an=document.getElementById('home-anillos60'); if(s61) s61.style.order=-4; if(wb) wb.style.order=-3; if(hy) hy.style.order=-2; if(an) an.style.order=-1; }catch(e){} try{ ini90(); var n=document.getElementById('home-nav80'); if(n) n.classList.add('oc90'); var w=document.querySelector('#screen-home .widget-area'); if(w) w.classList.add('wa90'); }catch(e){} });
  
 try{ Object.keys(HUB_DE46).forEach(function(s){ SIN_LT82[s]=1; }); }catch(e){}
+ 
+try{ PUNTOS84=PUNTOS84.filter(function(p){ return !(p[0]==='#screen-home *'&&p[1]==='Dinero disponible'); }); }catch(e){}
 
 </script>
 <script>
